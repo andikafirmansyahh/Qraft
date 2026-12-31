@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/(create|scan|recover|templates|library|settings|privacy)","destination":"/index.html"}]}

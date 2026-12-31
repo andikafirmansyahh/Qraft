@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qraft.andikafirmansyah.web.id/sitemap.xml

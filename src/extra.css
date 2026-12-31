@@ -1,0 +1,238 @@
+@import "tailwindcss/utilities.css" source(none);
+@font-face {
+  font-family: "DM Sans";
+  src: url(/dm-sans.woff2);
+  font-weight: 100 1000;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Space Grotesk";
+  src: url(/space-grotesk.woff2);
+  font-weight: 300 700;
+  font-display: swap;
+}
+body {
+  overflow-wrap: anywhere;
+}
+input[type="color"] {
+  flex: none;
+  width: 28px;
+  height: 34px;
+  padding: 0;
+  cursor: pointer;
+}
+.tel label:first-child {
+  width: 30%;
+}
+.name {
+  display: block;
+  text-align: left;
+  padding: 0;
+  max-width: 75%;
+}
+.libtools select {
+  width: auto;
+}
+.tilepic .paper {
+  width: 100%;
+}
+pre {
+  white-space: pre-wrap;
+  font: inherit;
+  max-height: 250px;
+  overflow: auto;
+}
+input,
+button,
+select,
+textarea {
+  scroll-margin: 100px;
+}
+.grid > * {
+  min-width: 0;
+}
+@media (max-width: 767px) {
+  .libtools select {
+    width: 100%;
+  }
+  .preview h3 {
+    font-size: 19px;
+  }
+  .badge {
+    max-width: 51%;
+  }
+}
+@media (max-width: 374px) {
+  .types button {
+    padding-inline: 1px;
+    font-size: 12px;
+  }
+  .tools .language svg {
+    display: none;
+  }
+  .badge {
+    padding: 6px;
+  }
+}
+@media (min-width: 768px) and (max-width: 870px) {
+  nav button {
+    font-size: 13px;
+    padding: 6px;
+  }
+  .tools .language {
+    padding: 6px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+video,
+.photoArea canvas {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+.photoArea {
+  position: relative;
+}
+.photoArea > svg,
+.mark {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.mark {
+  background: transparent;
+  pointer-events: auto;
+  border: 2px solid #234beb;
+  min-height: 0;
+  padding: 0;
+  border-radius: 4px;
+}
+.mark.on {
+  border: 3px solid #c0f545;
+  box-shadow: 0 0 0 2px #111;
+}
+.mark:not(.on) u {
+  background: #234beb;
+  color: white;
+}
+.corners {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 12px;
+}
+summary {
+  cursor: pointer;
+}
+@media (min-width: 768px) {
+  .grid:has(.photoArea) > .box:first-child {
+    position: sticky;
+    top: 16px;
+  }
+}
+.compare {
+  margin-top: 16px;
+}
+.compare canvas {
+  width: 100%;
+  height: 100%;
+  max-height: inherit;
+  object-fit: contain;
+  position: absolute;
+  inset: 0;
+}
+@media (max-width: 767px) {
+  .compare .group button {
+    font-size: 12px;
+  }
+}
+
+.empty {
+  max-width: none;
+  margin-top: 24px;
+}
+.handle {
+  position: absolute;
+  translate: -50% -50%;
+  width: 44px;
+  height: 44px;
+  touch-action: none;
+  background: transparent;
+  border: none;
+  padding: 0;
+  z-index: 1;
+  cursor: grab;
+}
+.handle:after {
+  content: "";
+  display: block;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #234beb;
+  border: 3px solid white;
+  box-shadow: 0 1px 6px #10182e70;
+}
+.jump {
+  display: none;
+}
+#preview {
+  scroll-margin-top: 12px;
+}
+#toast {
+  max-width: 90vw;
+}
+@media (max-width: 767px) {
+  .jump {
+    display: flex;
+    position: fixed;
+    right: 18px;
+    bottom: calc(84px + env(safe-area-inset-bottom));
+    z-index: 3;
+    box-shadow: 0 4px 18px #10182e33;
+  }
+  .design {
+    margin-bottom: 48px;
+  }
+  .sub .row.equal:has(input[type="color"]) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  main {
+    padding-bottom: calc(112px + env(safe-area-inset-bottom));
+  }
+  .photoArea {
+    margin: 6px;
+  }
+  .group button {
+    min-height: 44px;
+  }
+}
+button:focus-visible,
+input:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+.input input:focus-visible {
+  outline: 0;
+}
+
+.sectionTitle {
+  font-size: 23px;
+}
+@media (max-width: 767px) {
+  .sectionTitle {
+    font-size: 20px;
+  }
+  .preview .sectionTitle {
+    font-size: 19px;
+  }
+}
